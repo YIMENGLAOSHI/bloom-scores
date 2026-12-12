@@ -14,3 +14,8 @@
 | [score-universal-ir](https://github.com/yimeng2026/score-universal-ir) | 通用乐谱 IR 编解码器（本库 MIDI/PDF 可作其测试语料） |
 | [bloombloomgarden](https://github.com/yimeng2026/bloombloomgarden) | 花园控制面 |
 | [garden-index](https://github.com/yimeng2026/garden-index) | 总目录 |
+
+## 来源闭环（provenance）
+
+本库套件由 [score-universal-ir](https://github.com/yimeng2026/score-universal-ir) 的 `compositions/*.py` 生成（承/衡/回/点/电/衍/辩/节气…一一对应）；`report.json` 即该 IR 校验器的构建报告（form_spec / defect_codes / aesthetics）。母带渲染链：IR → MIDI → 母带（FLAC，本机另存）。
+对应关系清单：score-universal-ir `corpus/bloom_scores_manifest.json`。
