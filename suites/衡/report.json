@@ -1,0 +1,36 @@
+{
+  "title": "衡 (XI)",
+  "form_spec": "symphony-heng",
+  "tonality": "F shang（五段回文 A-B-C-B'-A'）",
+  "bars": [
+    580
+  ],
+  "arch": {
+    "mirrored_parts": 834,
+    "mirror_bars": 4956,
+    "center_dyn_bars": 1120
+  },
+  "build_seconds": 7.3,
+  "defects_final": 12,
+  "defect_codes": [
+    "quality.dynamics_variety",
+    "quality.timbre_stagnation",
+    "quality.timbre_stagnation",
+    "quality.timbre_stagnation",
+    "quality.timbre_stagnation",
+    "quality.timbre_stagnation",
+    "quality.parallel_fifths_octaves",
+    "quality.parallel_fifths_octaves",
+    "quality.parallel_fifths_octaves",
+    "quality.parallel_fifths_octaves",
+    "quality.parallel_fifths_octaves",
+    "quality.parallel_fifths_octaves"
+  ],
+  "aesthetics": {
+    "tension_dynRange": 0.1428,
+    "tension_peak": 0.803,
+    "crowding_mean": 0,
+    "crowding_max": 0,
+    "surp_mean": 2.36
+  }
+}
