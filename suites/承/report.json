@@ -1,0 +1,71 @@
+{
+  "title": "承 (VII)",
+  "form_spec": "symphony-cheng",
+  "tonality": "D宫→G徵→E角→B羽→D宫（螺旋闭合）",
+  "bars_per_movement": [
+    400,
+    400,
+    340,
+    360,
+    300
+  ],
+  "growth": {
+    "dyn_bars": 40759,
+    "cluster_bars": 3128,
+    "swap_bars": 6268
+  },
+  "per_stage_warns": {
+    "1.缘起": {
+      "clef_mismatch": 1,
+      "single_climax": 3,
+      "dynamics_variety": 1,
+      "timbre_stagnation": 1
+    },
+    "2.流播": {
+      "clef_mismatch": 1,
+      "single_climax": 3,
+      "dynamics_variety": 1,
+      "timbre_stagnation": 1
+    },
+    "3.凝晶": {
+      "clef_mismatch": 1,
+      "single_climax": 3,
+      "silence_streak": 1,
+      "dynamics_variety": 1,
+      "timbre_stagnation": 2
+    },
+    "4.归简": {
+      "clef_mismatch": 1,
+      "single_climax": 2,
+      "silence_streak": 2,
+      "dynamics_variety": 1,
+      "timbre_stagnation": 1
+    },
+    "5.对话": {
+      "clef_mismatch": 1,
+      "single_climax": 3
+    }
+  },
+  "build_seconds": 30.2,
+  "defects_final": 11,
+  "defect_codes": [
+    "quality.timbre_stagnation",
+    "quality.timbre_stagnation",
+    "quality.timbre_stagnation",
+    "quality.timbre_stagnation",
+    "quality.timbre_stagnation",
+    "quality.parallel_fifths_octaves",
+    "quality.parallel_fifths_octaves",
+    "quality.parallel_fifths_octaves",
+    "quality.parallel_fifths_octaves",
+    "quality.parallel_fifths_octaves",
+    "quality.parallel_fifths_octaves"
+  ],
+  "aesthetics": {
+    "tension_dynRange": 0.1617,
+    "tension_peak": 0.322,
+    "crowding_mean": 0,
+    "crowding_max": 0,
+    "surp_mean": 2.45
+  }
+}
