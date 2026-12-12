@@ -1,0 +1,36 @@
+{
+  "title": "回 (IX)",
+  "form_spec": "symphony-hui",
+  "tonality": "D shang（答题在属 +7）",
+  "bars": [
+    750
+  ],
+  "fugal_answers": {
+    "subject_ref": 76,
+    "answers_set": 29
+  },
+  "build_seconds": 9.0,
+  "defects_final": 12,
+  "defect_codes": [
+    "quality.dynamics_variety",
+    "quality.register_collision",
+    "quality.timbre_stagnation",
+    "quality.timbre_stagnation",
+    "quality.timbre_stagnation",
+    "quality.timbre_stagnation",
+    "quality.parallel_fifths_octaves",
+    "quality.parallel_fifths_octaves",
+    "quality.parallel_fifths_octaves",
+    "quality.parallel_fifths_octaves",
+    "quality.parallel_fifths_octaves",
+    "quality.parallel_fifths_octaves"
+  ],
+  "escalated_blocks": 15,
+  "aesthetics": {
+    "tension_dynRange": 0.1505,
+    "tension_peak": 0.814,
+    "crowding_mean": 0.005,
+    "crowding_max": 2,
+    "surp_mean": 2.346
+  }
+}
