@@ -1,0 +1,34 @@
+{
+  "title": "辩 (XIII)",
+  "form_spec": "symphony-bian",
+  "tonality": "G gong（vn1 × vc 双协奏）",
+  "bars": [
+    650
+  ],
+  "duel_shape": {
+    "soloA": 1040,
+    "soloB": 1040,
+    "duel": 840,
+    "debate": 120,
+    "union": 180
+  },
+  "build_seconds": 8.0,
+  "defects_final": 8,
+  "defect_codes": [
+    "quality.timbre_stagnation",
+    "quality.timbre_stagnation",
+    "quality.parallel_fifths_octaves",
+    "quality.parallel_fifths_octaves",
+    "quality.parallel_fifths_octaves",
+    "quality.parallel_fifths_octaves",
+    "quality.parallel_fifths_octaves",
+    "quality.parallel_fifths_octaves"
+  ],
+  "aesthetics": {
+    "tension_dynRange": 0.3172,
+    "tension_peak": 0.82,
+    "crowding_mean": 0,
+    "crowding_max": 0,
+    "surp_mean": 2.492
+  }
+}
