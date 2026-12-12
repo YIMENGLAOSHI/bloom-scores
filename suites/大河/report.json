@@ -1,0 +1,32 @@
+{
+  "title": "大河 (F)",
+  "form_spec": "symphony-river",
+  "tonality": "A shang -> D gong (single-movement progressive)",
+  "bars": [
+    620
+  ],
+  "genesis_shape": {
+    "muted_bars": 660,
+    "sea_snapped": 4320,
+    "pedal_bars": 640
+  },
+  "build_seconds": 11.5,
+  "defects_final": 7,
+  "defect_codes": [
+    "quality.timbre_stagnation",
+    "quality.parallel_fifths_octaves",
+    "quality.parallel_fifths_octaves",
+    "quality.parallel_fifths_octaves",
+    "quality.parallel_fifths_octaves",
+    "quality.parallel_fifths_octaves",
+    "quality.parallel_fifths_octaves"
+  ],
+  "escalated_blocks": 0,
+  "aesthetics": {
+    "tension_dynRange": 0.0977,
+    "tension_peak": 0.546,
+    "crowding_mean": 0,
+    "crowding_max": 0,
+    "surp_mean": 2.593
+  }
+}
