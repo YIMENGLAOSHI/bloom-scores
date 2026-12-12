@@ -1,0 +1,52 @@
+{
+  "title": "编钟·华夏 (E)",
+  "form_spec": "symphony-zhongming",
+  "tonality": "I: D gong -> II: A zhi (progressive, require_return=False)",
+  "bars_per_movement": [
+    300,
+    400
+  ],
+  "projection": {
+    "cluster_bars": 5140,
+    "pipa_bars": 400,
+    "snapped": 2008
+  },
+  "deparallel_fixed": 0,
+  "build_seconds": 11.9,
+  "defects_final": 25,
+  "defect_codes": [
+    "cross_part_relation",
+    "cross_part_relation",
+    "cross_part_relation",
+    "cross_part_relation",
+    "cross_part_relation",
+    "cross_part_relation",
+    "cross_part_relation",
+    "cross_part_relation",
+    "cross_part_relation",
+    "cross_part_relation",
+    "cross_part_relation",
+    "cross_part_relation",
+    "cross_part_relation",
+    "cross_part_relation",
+    "cross_part_relation",
+    "cross_part_relation",
+    "quality.timbre_stagnation",
+    "quality.timbre_stagnation",
+    "quality.timbre_stagnation",
+    "quality.parallel_fifths_octaves",
+    "quality.parallel_fifths_octaves",
+    "quality.parallel_fifths_octaves",
+    "quality.parallel_fifths_octaves",
+    "quality.parallel_fifths_octaves",
+    "quality.parallel_fifths_octaves"
+  ],
+  "escalated_blocks": 0,
+  "aesthetics": {
+    "tension_dynRange": 0.1987,
+    "tension_peak": 0.356,
+    "crowding_mean": 0.623,
+    "crowding_max": 105,
+    "surp_mean": 2.26
+  }
+}
