@@ -1,0 +1,38 @@
+{
+  "title": "流 (XII)",
+  "form_spec": "symphony-liu",
+  "tonality": "D gong（12/8 相位：12 八分细胞逐轮错拍）",
+  "bars": [
+    600
+  ],
+  "phase_process": {
+    "bars_written": 1440,
+    "parts": [
+      "cl1",
+      "fl1",
+      "glock",
+      "mar",
+      "ob1",
+      "vn1",
+      "vn2"
+    ]
+  },
+  "build_seconds": 9.3,
+  "defects_final": 7,
+  "defect_codes": [
+    "quality.timbre_stagnation",
+    "quality.parallel_fifths_octaves",
+    "quality.parallel_fifths_octaves",
+    "quality.parallel_fifths_octaves",
+    "quality.parallel_fifths_octaves",
+    "quality.parallel_fifths_octaves",
+    "quality.parallel_fifths_octaves"
+  ],
+  "aesthetics": {
+    "tension_dynRange": 0.1456,
+    "tension_peak": 0.554,
+    "crowding_mean": 0,
+    "crowding_max": 0,
+    "surp_mean": 2.535
+  }
+}
