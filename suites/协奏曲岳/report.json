@@ -1,0 +1,35 @@
+{
+  "title": "岳 (D)",
+  "form_spec": "symphony-yue",
+  "tonality": "C gong",
+  "solo": "violin (vn1)",
+  "bars": [
+    620
+  ],
+  "dialogue_shape": {
+    "dialogue_swap": 1268,
+    "cadenza_muted": 1300,
+    "solo_bars": 0
+  },
+  "build_seconds": 8.6,
+  "defects_final": 9,
+  "defect_codes": [
+    "quality.dynamics_variety",
+    "quality.register_collision",
+    "quality.timbre_stagnation",
+    "quality.parallel_fifths_octaves",
+    "quality.parallel_fifths_octaves",
+    "quality.parallel_fifths_octaves",
+    "quality.parallel_fifths_octaves",
+    "quality.parallel_fifths_octaves",
+    "quality.parallel_fifths_octaves"
+  ],
+  "escalated_blocks": 0,
+  "aesthetics": {
+    "tension_dynRange": 0.1362,
+    "tension_peak": 0.982,
+    "crowding_mean": 0,
+    "crowding_max": 0,
+    "surp_mean": 2.524
+  }
+}
