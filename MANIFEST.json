@@ -1,0 +1,11 @@
+{
+ "zenodo": {
+  "concept": "10.5281/zenodo.25119733",
+  "latest_version": "10.5281/zenodo.25124190",
+  "files": 27,
+  "size_gb": 1.02
+ },
+ "license": "CC BY-NC 4.0",
+ "generator": "score-universal-ir compositions/*.py (see corpus/bloom_scores_manifest.json in that repo)",
+ "masters_note": "FLAC masters stored on Zenodo (12 whole + 2 suites in 12MB volumes with SHA256SUMS/RECONSTRUCT); repo holds MIDI/scores/reports"
+}
