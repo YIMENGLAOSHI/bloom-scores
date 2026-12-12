@@ -1,0 +1,51 @@
+{
+  "title": "节气八阕 (C)",
+  "form_spec": "symphony-jieqi",
+  "tonality": "一均八阕: D宫→E商→F#角→A徵→B羽→A徵→B羽→D宫",
+  "meters": [
+    "4/4",
+    "6/8",
+    "2/4",
+    "3/4",
+    "12/8",
+    "3/4",
+    "4/4",
+    "6/8"
+  ],
+  "bars_per_movement": [
+    180,
+    180,
+    180,
+    180,
+    180,
+    180,
+    180,
+    180
+  ],
+  "dyn_bars": 19620,
+  "anchor_reprise_bars": 40,
+  "build_seconds": 14.9,
+  "defects_final": 12,
+  "defect_codes": [
+    "quality.timbre_stagnation",
+    "quality.timbre_stagnation",
+    "quality.timbre_stagnation",
+    "quality.timbre_stagnation",
+    "quality.timbre_stagnation",
+    "quality.timbre_stagnation",
+    "quality.parallel_fifths_octaves",
+    "quality.parallel_fifths_octaves",
+    "quality.parallel_fifths_octaves",
+    "quality.parallel_fifths_octaves",
+    "quality.parallel_fifths_octaves",
+    "quality.parallel_fifths_octaves"
+  ],
+  "escalated_blocks": 0,
+  "aesthetics": {
+    "tension_dynRange": 0.1089,
+    "tension_peak": 0.429,
+    "crowding_mean": 0,
+    "crowding_max": 0,
+    "surp_mean": 2.287
+  }
+}
