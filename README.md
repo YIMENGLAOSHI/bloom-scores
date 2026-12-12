@@ -19,3 +19,9 @@
 
 本库套件由 [score-universal-ir](https://github.com/yimeng2026/score-universal-ir) 的 `compositions/*.py` 生成（承/衡/回/点/电/衍/辩/节气…一一对应）；`report.json` 即该 IR 校验器的构建报告（form_spec / defect_codes / aesthetics）。母带渲染链：IR → MIDI → 母带（FLAC，本机另存）。
 对应关系清单：score-universal-ir `corpus/bloom_scores_manifest.json`。
+
+## 母带 Zenodo 存档（2026-12-12 已发布）
+
+- **DOI**: [10.5281/zenodo.25119734](https://doi.org/10.5281/zenodo.25119734)（concept 10.5281/zenodo.25119733）
+- 内容：12 个完整母带 + 编钟·华夏/山河四季分卷（12MB×12）+ SHA256SUMS + RECONSTRUCT；共 28 文件 1.05GB
+- 许可：记录页为 CC BY 4.0（仓库为 CC BY-NC 4.0，差异已记录，待 v2 统一）
