@@ -7,5 +7,13 @@
  },
  "license": "CC BY-NC 4.0",
  "generator": "score-universal-ir compositions/*.py (see corpus/bloom_scores_manifest.json in that repo)",
- "masters_note": "FLAC masters stored on Zenodo (12 whole + 2 suites in 12MB volumes with SHA256SUMS/RECONSTRUCT); repo holds MIDI/scores/reports"
+ "masters_note": "FLAC masters stored on Zenodo (12 whole + 2 suites in 12MB volumes with SHA256SUMS/RECONSTRUCT); repo holds MIDI/scores/reports",
+ "suites": 14,
+ "files": {
+  "midi": 14,
+  "pdf": 15,
+  "musicxml": 1,
+  "report": 14
+ },
+ "inventory_note": "2026-12-15: removed byte-identical duplicate 承_第二版_总谱_连续版.pdf; 电 has no score PDF."
 }
