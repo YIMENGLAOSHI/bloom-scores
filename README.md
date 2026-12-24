@@ -2,8 +2,8 @@
 
 
 > [!NOTE]
-> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-14 · 55 次提交 · **千界花园 · 研究线**
-> 🏠 [账户主页](https://github.com/yimeng2026) ｜ 🗂 [全目录 garden-index](https://github.com/yimeng2026/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/yimeng2026/garden-registry)
+> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-25 · 提交历史见 [commits](https://github.com/YIMENGLAOSHI/bloom-scores/commits/main) · **千界花园 · 研究线**
+> 🏠 [账户主页](https://github.com/YIMENGLAOSHI) ｜ 🗂 [全目录 garden-index](https://github.com/YIMENGLAOSHI/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/YIMENGLAOSHI/garden-registry)
 
 承 / 衡 / 回 / 流 / 点 / 电 / 衍 / 辩 / 大河 / 山河四季 / 丝路行 / 协奏曲岳 / 编钟·华夏 / 节气八阕。
 
@@ -52,13 +52,13 @@
 
 | 项目 | 关系 |
 |---|---|
-| [score-universal-ir](https://github.com/yimeng2026/score-universal-ir) | 通用乐谱 IR 编解码器（本库 MIDI/PDF 可作其测试语料） |
-| [bloombloomgarden](https://github.com/yimeng2026/bloombloomgarden) | 花园控制面 |
-| [garden-index](https://github.com/yimeng2026/garden-index) | 总目录 |
+| [score-universal-ir](https://github.com/YIMENGLAOSHI/score-universal-ir) | 通用乐谱 IR 编解码器（本库 MIDI/PDF 可作其测试语料） |
+| [bloombloomgarden](https://github.com/YIMENGLAOSHI/bloombloomgarden) | 花园控制面 |
+| [garden-index](https://github.com/YIMENGLAOSHI/garden-index) | 总目录 |
 
 ## 来源闭环（provenance）
 
-本库套件由 [score-universal-ir](https://github.com/yimeng2026/score-universal-ir) 的 `compositions/*.py` 生成（承/衡/回/点/电/衍/辩/节气…一一对应）；`report.json` 即该 IR 校验器的构建报告（form_spec / defect_codes / aesthetics）。母带渲染链：IR → MIDI → 母带（FLAC，本机另存）。
+本库套件由 [score-universal-ir](https://github.com/YIMENGLAOSHI/score-universal-ir) 的 `compositions/*.py` 生成（承/衡/回/点/电/衍/辩/节气…一一对应）；`report.json` 即该 IR 校验器的构建报告（form_spec / defect_codes / aesthetics）。母带渲染链：IR → MIDI → 母带（FLAC，本机另存）。
 对应关系清单：score-universal-ir `corpus/bloom_scores_manifest.json`。
 
 ## 母带 Zenodo 存档（2026-12-12 已发布）
